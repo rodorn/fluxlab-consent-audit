@@ -101,4 +101,4 @@ MIT.
 
 ---
 
-Zbudowane przez FluxLab, https://fluxlab.pl. Automatyzacja procesow i wdrozenia AI dla malych firm.
+Wersja online: https://fluxlab.pl/kontrola-banera-cookies. Zbudowane przez FluxLab, https://fluxlab.pl. Automatyzacja procesow i wdrozenia AI dla malych firm.
